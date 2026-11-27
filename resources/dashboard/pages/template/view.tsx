@@ -222,7 +222,7 @@ export default function TemplateView({ data }: ViewProps) {
                         </div>
                         <div className="flex flex-col">
                             <span className="text-xs font-medium text-muted-foreground">Total Items</span>
-                            <span className="text-2xl font-bold tracking-tight">{stats.totalItems}</span>
+                            <span className="text-2xl font-bold">{stats.totalItems}</span>
                         </div>
                     </CardContent>
                 </Card>
@@ -234,7 +234,7 @@ export default function TemplateView({ data }: ViewProps) {
                         </div>
                         <div className="flex flex-col">
                             <span className="text-xs font-medium text-muted-foreground">Active Items</span>
-                            <span className="text-2xl font-bold tracking-tight">{stats.activeItems}</span>
+                            <span className="text-2xl font-bold">{stats.activeItems}</span>
                         </div>
                     </CardContent>
                 </Card>
@@ -246,7 +246,7 @@ export default function TemplateView({ data }: ViewProps) {
                         </div>
                         <div className="flex flex-col">
                             <span className="text-xs font-medium text-muted-foreground">Total Stock</span>
-                            <span className="text-2xl font-bold tracking-tight">{stats.totalStock}</span>
+                            <span className="text-2xl font-bold">{stats.totalStock}</span>
                         </div>
                     </CardContent>
                 </Card>
@@ -258,7 +258,7 @@ export default function TemplateView({ data }: ViewProps) {
                         </div>
                         <div className="flex flex-col">
                             <span className="text-xs font-medium text-muted-foreground">Categories</span>
-                            <span className="text-2xl font-bold tracking-tight">{stats.categories}</span>
+                            <span className="text-2xl font-bold">{stats.categories}</span>
                         </div>
                     </CardContent>
                 </Card>
@@ -383,7 +383,7 @@ export default function TemplateView({ data }: ViewProps) {
             <Card className="p-5">
                 <div className="flex flex-col gap-4">
                     <div className="flex flex-col gap-1">
-                        <h3 className="text-base font-semibold tracking-tight">Discord Component Preview</h3>
+                        <h3 className="text-base font-semibold">Discord Component Preview</h3>
                         <p className="text-xs text-muted-foreground">Interactive preview demonstrating message buttons and select menus matching Discord Gateway interactions.</p>
                     </div>
 
